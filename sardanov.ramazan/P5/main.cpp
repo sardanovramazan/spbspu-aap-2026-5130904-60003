@@ -140,6 +140,7 @@ int main()
   {
     std::cerr << "Error: " << e.what() << "\n";
     ret_code = 2;
+    sardanov::deleteShapes(shapes, size);
   }
 
   sardanov::deleteShapes(shapes, size);
